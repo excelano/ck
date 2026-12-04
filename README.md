@@ -1,4 +1,4 @@
-# ck — report what changed, not what happened
+# ck: report what changed, not what happened
 
 `ck` wraps a command and reports **what changed in its failures since the last run**,
 instead of reprinting the whole output. It exists for coding agents, whose reading is
@@ -44,7 +44,7 @@ structured output, a plain shell script, a one-shot invocation: it passes throug
 preserves the exit code. Variable assignments come along as they would in a shell, so
 `ck RUST_BACKTRACE=1 cargo test` does what you mean.
 
-The exception is shell builtins — `cd`, `export`, `source` — which have no executable
+The exception is shell builtins (`cd`, `export`, `source`), which have no executable
 behind them and so cannot be wrapped by anything. Run those without `ck`; it will tell you
 so rather than reporting a missing command.
 
@@ -55,7 +55,7 @@ suites during a fix loop, compile errors during a refactor, linters during a cle
 type checkers.
 
 It does nothing for a one-shot command, and nothing where you want the full output for its
-own sake — a query result, a report, a build log you are reading deliberately. It costs
+own sake: a query result, a report, a build log you are reading deliberately. It costs
 nothing there either. Shadow mode prints the verdict and the raw output together when you
 want both.
 
