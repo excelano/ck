@@ -3,7 +3,6 @@ name = "ck"
 version = "0.1.0"
 edition = "2024"
 description = "Report what changed in a command's failures since the last run"
-homepage = "https://github.com/excelano/ck"
 repository = "https://github.com/excelano/ck"
 license = "MIT"
 authors = ["David M. Anderson"]
